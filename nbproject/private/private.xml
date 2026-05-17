@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/dsi/affecterTS.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/dsi/listeReclamations.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/ts/traiter.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/employe/dashboard.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/includes/footer.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/servlet/LogoutServlet.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/ts/mesTickets.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/servlet/CommentaireServlet.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Commentaire.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/includes/navbar.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/dao/DBConnection.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/servlet/ReclamationServlet.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/ts/dashboard.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/servlet/AffectationServlet.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/dao/ReclamationDAO.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Specialite.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/servlet/LoginServlet.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/employe/ajouterReclamation.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Personne.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Reclamation.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Depot.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/dao/LoginDAO.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/utils/PasswordUtil.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Ville.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Service.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/model/Categorie.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/auth/login.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/src/java/dao/CommentaireDAO.java</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/dsi/dashboard.jsp</file>
+            <file>file:/C:/Users/medal/OneDrive/Desktop/gstincidents/web/employe/mesReclamations.jsp</file>
+        </group>
+    </open-files>
+</project-private>
